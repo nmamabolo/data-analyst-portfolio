@@ -1,0 +1,16 @@
+event_seq,caller_id,queue_name,occurred_at,direction,outcome
+1,SAMPLE-A,General,2026-01-15T09:00:00Z,inbound,missed
+2,SAMPLE-A,Booking,2026-01-15T09:08:00Z,inbound,missed
+3,SAMPLE-B,Booking,2026-01-15T09:12:00Z,inbound,missed
+4,SAMPLE-B,Booking,2026-01-15T09:16:00Z,outbound,reached
+5,SAMPLE-C,General,2026-01-15T09:21:00Z,inbound,missed
+6,SAMPLE-C,General,2026-01-15T09:24:00Z,inbound,answered
+7,SAMPLE-C,Billing,2026-01-15T09:31:00Z,inbound,missed
+8,SAMPLE-D,Billing,2026-01-15T09:38:00Z,inbound,missed
+9,SAMPLE-D,Billing,2026-01-15T09:42:00Z,outbound,no_answer
+10,SAMPLE-E,General,2026-01-15T09:45:00Z,inbound,missed
+11,SAMPLE-E,General,2026-01-15T09:45:00Z,outbound,reached
+12,SAMPLE-F,General,2026-01-15T09:50:00Z,inbound,missed
+13,SAMPLE-F,General,2026-01-15T10:05:00Z,outbound,reached
+14,SAMPLE-G,Billing,2026-01-15T09:55:00Z,outbound,no_answer
+2,SAMPLE-A,Booking,2026-01-15T09:08:00Z,inbound,missed
